@@ -44,20 +44,20 @@ Automated braking zone detection algorithm identifying major braking events and 
 ## Example Output
 
 ### Driver Coaching Report
-'''text Priority Corner: Corner 7
+Priority Corner: Corner 7
 Throttle Delay: 71 m
 Minimum Speed: 223 km/h
 Peak Brake: 63%
 Observation:
 Throttle application occurs significantly later than the rest of the lap.
 Recommendation:
-Focus on earlier throttle application after the apex'''
+Focus on earlier throttle application after the apex
 
 ### Lap Comparison
-'''text 
+ 
 Corner 3
 Lap 4 Delay: 33 m
 Lap 9 Delay: 2 m
 Difference: -31 m
 Findings:
-Lap 9 achieved earlier throttle application and improved corner exit performance.'''
+Lap 9 achieved earlier throttle application and improved corner exit performance
